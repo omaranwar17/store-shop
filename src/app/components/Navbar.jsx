@@ -62,6 +62,7 @@ const Navbar = () => {
           
           <a className="nav-link" href="contact">{t('contact')}</a>
           <a className="nav-link" href="cart">{t('cart')}</a>
+
           <a className="nav-link" href="product">{t('product')}</a>
         </div>
 
